@@ -1,0 +1,14 @@
+# Dipendenze e compilazione
+node_modules/
+dist/
+out-tsc/
+.angular/
+coverage/
+
+# IDE
+.idea/
+.vscode/
+
+# Varie
+*.log
+.DS_Store
